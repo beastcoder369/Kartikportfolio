@@ -23,7 +23,7 @@ A stunning 3D interactive portfolio website featuring a game-like experience wit
 
 ## 📦 Installation
 
-```bash
+#bash
 # Install dependencies
 npm install
 
@@ -92,7 +92,7 @@ Edit `tailwind.config.js` to change the color scheme.
 
 Modify `src/models/KartikCharacter.jsx` to customize the character appearance and animations.
 
-## 🚀 Deployment to Vercel
+
 
 1. Push your code to GitHub
 2. Go to [Vercel](https://vercel.com)
