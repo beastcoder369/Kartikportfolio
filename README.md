@@ -4,6 +4,7 @@ A stunning 3D interactive portfolio website featuring a game-like experience wit
 
 ## 🎮 Features
 
+- **AI Portfolio Assistant**: Smart chatbot that answers questions about Kartik's resume and projects (Python Backend + OpenRouter)
 - **Interactive 3D Home Page**: Main character with animations, clickable to wave
 - **Floating Skill Orbs**: 33 technology skills orbiting in 3D space
 - **Smooth Navigation**: Responsive navbar with smooth scrolling
@@ -15,11 +16,10 @@ A stunning 3D interactive portfolio website featuring a game-like experience wit
 
 ## 🛠️ Tech Stack
 
-- **React** - UI framework
-- **Three.js** (React Three Fiber) - 3D graphics
-- **Tailwind CSS** - Styling
-- **Framer Motion** - Animations
-- **Vite** - Build tool
+- **Frontend**: React (TypeScript), Three.js, Tailwind CSS, Framer Motion
+- **Backend**: Python (FastAPI), Uvicorn
+- **Chat Engine**: OpenRouter (Google Gemini 2.0 Flash Lite)
+- **Build Tool**: Vite
 
 ## 📦 Installation
 

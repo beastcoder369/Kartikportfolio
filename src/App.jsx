@@ -4,6 +4,7 @@ import About from './pages/About';
 import Projects from './pages/Projects';
 import UpcomingProjects from './pages/UpcomingProjects';
 import Contact from './pages/Contact';
+import AIChat from './components/AIChat';
 import './App.css';
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
       <Projects />
       <UpcomingProjects />
       <Contact />
+      <AIChat />
 
       {/* Footer */}
       <footer className="bg-gradient-to-r from-gray-900 via-purple-900 to-indigo-900 border-t border-purple-500/30 py-8">
